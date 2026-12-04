@@ -1,5 +1,8 @@
 # Student Placement Predictor 🎓
 
+## 🌐 Live Demo
+
+**Try the application here:** https://student-placement-predictor-btechstudent.streamlit.app/
 A Machine Learning-based web application that predicts the placement status of engineering students based on their academic performance, skills, internships, projects, and other relevant factors.
 
 The project uses classification algorithms to analyse student profiles and estimate their likelihood of being placed.
